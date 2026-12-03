@@ -1,0 +1,27 @@
+[project]
+name = "fastapi-redis-dianping"
+version = "0.1.0"
+description = "用 FastAPI 和 Redis 实现优惠券秒杀与达人探店"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiomysql>=0.3,<1",
+    "cryptography>=44",
+    "fastapi>=0.115,<1",
+    "pwdlib[argon2]>=0.2,<1",
+    "pydantic>=2.10,<3",
+    "pyjwt>=2.10,<3",
+    "python-dotenv>=1,<2",
+    "python-multipart>=0.0.32",
+    "redis>=5,<9",
+    "sqlalchemy[asyncio]>=2,<3",
+    "uvicorn>=0.32,<1",
+]
+
+[dependency-groups]
+dev = [
+    "locust>=2,<3",
+    "pytest>=8,<10",
+    "pytest-asyncio>=1,<2",
+    "tqdm>=4,<5",
+]
